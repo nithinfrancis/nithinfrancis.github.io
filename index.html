@@ -146,6 +146,171 @@
   </div>
 </section>
 
+<!-- AI TAGLINE -->
+<section class="block ai-band" id="ai">
+  <div class="wrap ai-grid">
+    <figure class="ai-art reveal" aria-labelledby="aiTag" title="Click me">
+      <svg id="bot" viewBox="0 0 560 500" role="img" aria-label="An original robot floating on a thruster. It holds out an open mechanical palm; above it hovers a glowing AI orb with Flutter, Dart, Firebase, Figma and Claude icons orbiting around it.">
+        <defs>
+          <linearGradient id="bgMetal" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#d6d3d1"/><stop offset="1" stop-color="#78716c"/></linearGradient>
+          <linearGradient id="bgMetalDark" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d6d3d1"/><stop offset="1" stop-color="#57534e"/></linearGradient>
+          <radialGradient id="bgJoint" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fafaf9"/><stop offset=".55" stop-color="#a8a29e"/><stop offset="1" stop-color="#44403c"/></radialGradient>
+          <linearGradient id="bgVisor" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1c1917"/><stop offset="1" stop-color="#050505"/></linearGradient>
+          <radialGradient id="bgOrb" cx="36%" cy="34%" r="72%"><stop offset="0" stop-color="#fdf2f8"/><stop offset=".35" stop-color="#f0abfc"/><stop offset=".7" stop-color="#a78bfa"/><stop offset="1" stop-color="#2dd4bf"/></radialGradient>
+          <radialGradient id="bgHalo" r="50%"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".6"/><stop offset=".6" stop-color="#f0abfc" stop-opacity=".15"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/></radialGradient>
+          <linearGradient id="bgBeam" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#5eead4" stop-opacity=".55"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/></linearGradient>
+          <radialGradient id="bgFlame" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#ecfeff"/><stop offset=".35" stop-color="#5eead4"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+          <filter id="bgGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+          <filter id="bgSoft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2"/></filter>
+        </defs>
+        <ellipse id="botShadow" cx="250" cy="482" rx="110" ry="11" class="shadow"/>
+        <g id="botBody">
+          <!-- thruster -->
+          <ellipse id="botFlame" cx="250" cy="430" rx="20" ry="34" fill="url(#bgFlame)" filter="url(#bgSoft)"/>
+          <path d="M232 406 H268 L262 428 H238 Z" class="dark-metal"/>
+          <!-- waving arm (robot's right, viewer's left): articulated, rotates at the shoulder -->
+          <g id="botWave">
+            <path d="M204 298 C186 332 152 346 146 372" class="arm-hose"/>
+            <g transform="translate(196 282) rotate(123.2)">
+              <path d="M2 -13 H54 Q63 -13 63 -6 V6 Q63 13 54 13 H2 Z" fill="url(#bgMetal)" class="shell"/>
+              <rect x="13" y="-5" width="38" height="10" rx="5" class="arm-dark"/>
+              <rect x="15" y="-3.2" width="20" height="6.4" rx="3" class="arm-cyl"/>
+              <rect x="34" y="-1.6" width="16" height="3.2" rx="1.6" class="arm-rod"/>
+              <path d="M8 -13 V13 M57 -12 V12" class="seam"/>
+            </g>
+            <g transform="translate(162 334) rotate(102)">
+              <path d="M0 -11 H38 Q45 -11 45 -5 V5 Q45 11 38 11 H0 Z" fill="url(#bgMetal)" class="shell"/>
+              <rect x="9" y="-11" width="5" height="22" class="arm-stripe"/>
+              <path d="M20 -5 H38 M20 0 H38 M20 5 H38" class="arm-vent"/>
+            </g>
+            <g transform="translate(162 334)"><circle r="14" class="arm-housing"/><circle r="8" fill="url(#bgJoint)" class="shell"/><circle r="3.5" class="arm-hub"/><circle cy="-10.5" r="1.4" class="arm-bolt"/><circle cx="10.5" r="1.4" class="arm-bolt"/><circle cy="10.5" r="1.4" class="arm-bolt"/><circle cx="-10.5" r="1.4" class="arm-bolt"/><circle cx="9" cy="9" r="2.4" class="arm-led"/></g>
+            <g transform="translate(148 392) rotate(193) scale(.82)">
+              <rect x="-11" y="6" width="22" height="14" rx="4" fill="url(#bgMetalDark)" class="shell"/>
+              <path d="M-11 11 H11 M-11 15 H11" class="arm-vent"/>
+              <g transform="translate(-24 -1) rotate(-58)"><rect x="-4.0" y="-11" width="8" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3.4" class="hand-knuckle"/><g transform="translate(0 -11) rotate(16)"><rect x="-3.5" y="-9" width="7" height="9" rx="2.5" class="hand-seg"/><circle cy="-9" r="3" class="hand-knuckle"/><g transform="translate(0 -9) rotate(12)"><path d="M-3.0 0 V-5 Q0 -9 3.0 -5 V0 Z" class="hand-tip"/></g></g></g>
+              <g transform="translate(-13 -5) rotate(-12)"><rect x="-3.5" y="-13" width="7" height="13" rx="2.5" class="hand-seg"/><circle cy="-13" r="3.4" class="hand-knuckle"/><g transform="translate(0 -13) rotate(8)"><rect x="-3.0" y="-11" width="6" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3" class="hand-knuckle"/><g transform="translate(0 -11) rotate(8)"><path d="M-2.5 0 V-6 Q0 -10 2.5 -6 V0 Z" class="hand-tip"/></g></g></g>
+              <g transform="translate(-2 -7) rotate(-2)"><rect x="-3.5" y="-15" width="7" height="15" rx="2.5" class="hand-seg"/><circle cy="-15" r="3.4" class="hand-knuckle"/><g transform="translate(0 -15) rotate(4)"><rect x="-3.0" y="-12" width="6" height="12" rx="2.5" class="hand-seg"/><circle cy="-12" r="3" class="hand-knuckle"/><g transform="translate(0 -12) rotate(6)"><path d="M-2.5 0 V-6 Q0 -10 2.5 -6 V0 Z" class="hand-tip"/></g></g></g>
+              <g transform="translate(9 -6) rotate(8)"><rect x="-3.5" y="-14" width="7" height="14" rx="2.5" class="hand-seg"/><circle cy="-14" r="3.4" class="hand-knuckle"/><g transform="translate(0 -14) rotate(-4)"><rect x="-3.0" y="-11" width="6" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3" class="hand-knuckle"/><g transform="translate(0 -11) rotate(-6)"><path d="M-2.5 0 V-6 Q0 -10 2.5 -6 V0 Z" class="hand-tip"/></g></g></g>
+              <g transform="translate(19 -3) rotate(20)"><rect x="-3.0" y="-11" width="6" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3.4" class="hand-knuckle"/><g transform="translate(0 -11) rotate(-8)"><rect x="-2.5" y="-9" width="5" height="9" rx="2.5" class="hand-seg"/><circle cy="-9" r="3" class="hand-knuckle"/><g transform="translate(0 -9) rotate(-8)"><path d="M-2.0 0 V-5 Q0 -9 2.0 -5 V0 Z" class="hand-tip"/></g></g></g>
+              <path d="M-27 -2 Q-27 -10 -18 -10 H20 Q27 -10 27 -2 L23 8 H-23 Z" fill="url(#bgMetal)" class="shell"/>
+              <path d="M-21 -2 H21" class="seam"/>
+            </g>
+          </g>
+          <g transform="translate(196 282)"><circle r="17" class="arm-housing"/><circle r="11" fill="url(#bgJoint)" class="shell"/><circle r="4.5" class="arm-hub"/><circle cy="-13.5" r="1.7" class="arm-bolt"/><circle cx="13.5" r="1.7" class="arm-bolt"/><circle cy="13.5" r="1.7" class="arm-bolt"/><circle cx="-13.5" r="1.7" class="arm-bolt"/></g>
+          <!-- torso -->
+          <path d="M192 272 Q192 250 214 250 H286 Q308 250 308 272 V356 Q308 410 250 414 Q192 410 192 356 Z" fill="url(#bgMetal)" class="shell"/>
+          <path d="M204 392 Q250 404 296 392" class="seam"/>
+          <rect x="220" y="276" width="60" height="46" rx="14" fill="url(#bgVisor)" class="panel"/>
+          <rect x="241" y="287" width="6" height="24" rx="3" class="logo-bar"/><rect x="253" y="287" width="6" height="24" rx="3" class="logo-bar"/>
+          <circle cx="232" cy="344" r="4" class="led a"/><circle cx="250" cy="346" r="4" class="led b"/><circle cx="268" cy="344" r="4" class="led c"/>
+          <!-- neck + head -->
+          <rect x="236" y="228" width="28" height="26" rx="6" fill="url(#bgMetalDark)" class="shell"/>
+          <line x1="250" y1="120" x2="250" y2="88" class="antenna"/><circle cx="250" cy="84" r="8" class="beacon"/>
+          <circle cx="166" cy="176" r="15" fill="url(#bgMetalDark)" class="shell"/><circle cx="166" cy="176" r="6" class="ear"/>
+          <circle cx="334" cy="176" r="15" fill="url(#bgMetalDark)" class="shell"/><circle cx="334" cy="176" r="6" class="ear"/>
+          <rect x="172" y="118" width="156" height="116" rx="44" fill="url(#bgMetal)" class="shell"/>
+          <path d="M196 132 Q250 118 304 132" class="glare"/>
+          <rect x="188" y="140" width="124" height="74" rx="32" fill="url(#bgVisor)" class="visor"/>
+          <g id="botEyes">
+            <g class="eyes-open">
+              <rect x="214" y="160" width="22" height="32" rx="11" class="eye-glow" filter="url(#bgSoft)"/><rect x="264" y="160" width="22" height="32" rx="11" class="eye-glow" filter="url(#bgSoft)"/>
+              <rect x="216" y="162" width="18" height="28" rx="9" class="eye"/><rect x="266" y="162" width="18" height="28" rx="9" class="eye"/>
+            </g>
+            <g class="eyes-happy"><path d="M214 182 Q225 164 236 182" class="eye-arc"/><path d="M264 182 Q275 164 286 182" class="eye-arc"/></g>
+          </g>
+          <path d="M240 202 Q250 208 260 202" class="mouth"/>
+          <!-- holding arm (viewer's right): articulated robotic arm with an open palm, AI above it -->
+          <g class="robo-arm">
+            <!-- hydraulic hose -->
+            <path d="M296 298 C318 336 352 344 372 330 C390 318 400 300 404 284" class="arm-hose"/>
+            <!-- upper arm link -->
+            <g transform="translate(306 282) rotate(33.7)">
+              <path d="M2 -14 H58 Q68 -14 68 -6 V6 Q68 14 58 14 H2 Z" fill="url(#bgMetal)" class="shell"/>
+              <rect x="14" y="-5" width="40" height="10" rx="5" class="arm-dark"/>
+              <rect x="16" y="-3.2" width="22" height="6.4" rx="3" class="arm-cyl"/>
+              <rect x="37" y="-1.6" width="16" height="3.2" rx="1.6" class="arm-rod"/>
+              <path d="M8 -14 V14 M62 -13 V13" class="seam"/>
+              <circle cx="10" cy="-9" r="1.6" class="arm-bolt"/><circle cx="10" cy="9" r="1.6" class="arm-bolt"/>
+            </g>
+            <!-- forearm link -->
+            <g transform="translate(360 318) rotate(-54.2)">
+              <path d="M0 -12 H54 Q62 -12 62 -5 V5 Q62 12 54 12 H0 Z" fill="url(#bgMetal)" class="shell"/>
+              <rect x="10" y="-12" width="5" height="24" class="arm-stripe"/>
+              <path d="M24 -6 H46 M24 0 H46 M24 6 H46" class="arm-vent"/>
+              <circle cx="52" cy="-7" r="1.5" class="arm-bolt"/><circle cx="52" cy="7" r="1.5" class="arm-bolt"/>
+            </g>
+            <!-- shoulder actuator -->
+            <g transform="translate(306 282)">
+              <circle r="19" class="arm-housing"/><circle r="13" fill="url(#bgJoint)" class="shell"/><circle r="5" class="arm-hub"/>
+              <circle cx="0" cy="-16" r="1.8" class="arm-bolt"/><circle cx="16" cy="0" r="1.8" class="arm-bolt"/><circle cx="0" cy="16" r="1.8" class="arm-bolt"/><circle cx="-16" cy="0" r="1.8" class="arm-bolt"/>
+            </g>
+            <!-- elbow actuator -->
+            <g transform="translate(360 318)">
+              <circle r="15" class="arm-housing"/><circle r="10" fill="url(#bgJoint)" class="shell"/><circle r="3.5" class="arm-hub"/>
+              <circle cx="0" cy="-12.5" r="1.5" class="arm-bolt"/><circle cx="12.5" cy="0" r="1.5" class="arm-bolt"/><circle cx="0" cy="12.5" r="1.5" class="arm-bolt"/><circle cx="-12.5" cy="0" r="1.5" class="arm-bolt"/>
+              <circle cx="-9" cy="9" r="2.4" class="arm-led"/>
+            </g>
+          </g>
+          <path id="botBeam" d="M380 250 L420 250 L440 150 L360 150 Z" fill="url(#bgBeam)"/>
+          <!-- wrist + mechanical hand, palm up -->
+          <g class="palm-hand robo-hand" transform="translate(400 256)">
+            <rect x="-11" y="6" width="22" height="14" rx="4" fill="url(#bgMetalDark)" class="shell"/>
+            <path d="M-11 11 H11 M-11 15 H11" class="arm-vent"/>
+            <g transform="translate(-27 0) rotate(-62)">
+              <rect x="-4.0" y="-11" width="8" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3.6" class="hand-knuckle"/>
+              <g transform="translate(0 -11) rotate(28)"><rect x="-3.5" y="-9" width="7" height="9" rx="2.5" class="hand-seg"/><circle cy="-9" r="3.2" class="hand-knuckle"/>
+                <g transform="translate(0 -9) rotate(22)"><path d="M-3.0 0 V-5 Q0 -9 3.0 -5 V0 Z" class="hand-tip"/></g></g>
+            </g>
+            <g transform="translate(-15 -5) rotate(-14)">
+              <rect x="-3.5" y="-13" width="7" height="13" rx="2.5" class="hand-seg"/><circle cy="-13" r="3.6" class="hand-knuckle"/>
+              <g transform="translate(0 -13) rotate(14)"><rect x="-3.0" y="-11" width="6" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3.2" class="hand-knuckle"/>
+                <g transform="translate(0 -11) rotate(14)"><path d="M-2.5 0 V-6 Q0 -10 2.5 -6 V0 Z" class="hand-tip"/></g></g>
+            </g>
+            <g transform="translate(-3 -7) rotate(-3)">
+              <rect x="-3.5" y="-15" width="7" height="15" rx="2.5" class="hand-seg"/><circle cy="-15" r="3.6" class="hand-knuckle"/>
+              <g transform="translate(0 -15) rotate(8)"><rect x="-3.0" y="-12" width="6" height="12" rx="2.5" class="hand-seg"/><circle cy="-12" r="3.2" class="hand-knuckle"/>
+                <g transform="translate(0 -12) rotate(10)"><path d="M-2.5 0 V-6 Q0 -10 2.5 -6 V0 Z" class="hand-tip"/></g></g>
+            </g>
+            <g transform="translate(9 -6) rotate(8)">
+              <rect x="-3.5" y="-14" width="7" height="14" rx="2.5" class="hand-seg"/><circle cy="-14" r="3.6" class="hand-knuckle"/>
+              <g transform="translate(0 -14) rotate(-8)"><rect x="-3.0" y="-11" width="6" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3.2" class="hand-knuckle"/>
+                <g transform="translate(0 -11) rotate(-10)"><path d="M-2.5 0 V-6 Q0 -10 2.5 -6 V0 Z" class="hand-tip"/></g></g>
+            </g>
+            <g transform="translate(20 -3) rotate(22)">
+              <rect x="-3.0" y="-11" width="6" height="11" rx="2.5" class="hand-seg"/><circle cy="-11" r="3.6" class="hand-knuckle"/>
+              <g transform="translate(0 -11) rotate(-14)"><rect x="-2.5" y="-9" width="5" height="9" rx="2.5" class="hand-seg"/><circle cy="-9" r="3.2" class="hand-knuckle"/>
+                <g transform="translate(0 -9) rotate(-14)"><path d="M-2.0 0 V-5 Q0 -9 2.0 -5 V0 Z" class="hand-tip"/></g></g>
+            </g>
+            <path d="M-30 -2 Q-30 -10 -20 -10 H22 Q30 -10 30 -2 L26 8 H-26 Z" fill="url(#bgMetal)" class="shell"/>
+            <path d="M-24 -2 H24" class="seam"/>
+            <ellipse cy="-4" rx="12" ry="3.5" class="palm-light"/>
+          </g>
+          <!-- AI orb with orbiting tools -->
+          <g id="botOrb">
+            <g id="orbitBack"></g>
+            <circle r="62" fill="url(#bgHalo)"/>
+            <ellipse rx="76" ry="22" class="orbit" transform="rotate(-14)"/>
+            <ellipse rx="58" ry="16" class="orbit" transform="rotate(32)"/>
+            <circle r="34" fill="url(#bgOrb)" class="orb" filter="url(#bgGlow)"/>
+            <circle r="28" fill="url(#bgOrb)" class="orb"/>
+            <path d="M-8 -12 C-18 -2 -2 8 -10 16" class="orb-swirl"/>
+            <text y="6" class="orb-txt">AI</text>
+            <g id="orbitFront"></g>
+            <g id="botSparks"></g>
+          </g>
+        </g>
+        <g id="botSay" class="say"><rect x="-34" y="-18" width="68" height="30" rx="15"/><text x="0" y="2">Hi! 👋</text></g>
+      </svg>
+    </figure>
+    <div class="ai-copy reveal">
+      <span class="sec-num">Tagline</span>
+      <h2 id="aiTag">The power of AI <em>in the palm of my hands.</em></h2>
+      <p>One hand, every tool. I pair Flutter with AI tools like Claude and Antigravity to design, build and ship faster — while the architecture, the craft and the final call stay in human hands.</p>
+      <div class="ai-pills"><span class="pill">Flutter</span><span class="pill">Dart</span><span class="pill">Firebase</span><span class="pill">Figma</span><span class="pill">Claude</span><span class="pill">Antigravity</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- SKILLS -->
 <section class="block" id="skills">
   <div class="wrap">
@@ -500,6 +665,7 @@
 <div class="print-only" id="printProjects"></div>
 
 <script src="assets/site.js"></script>
+<script src="assets/bot.js"></script>
 <script>
   // Hero "voice" card — typewriter + waveform
   const prompts = {

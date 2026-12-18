@@ -117,7 +117,7 @@
     const card = document.createElement('div'); card.className = 'bubble-card'; document.body.appendChild(card);
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Things that sit on top of the background — don't trigger bubbles through them
-    const BLOCK = '.rec-card, .rec-nav, .group-head, .tl, .edu-card, h1, .hero .lead, .strip p, .strip .row span, .stats, .sec-head h2, .sec-head p, .xp, footer > span, footer .links, .eyebrow, .tile, .orb-card, .project, .lab-panel, .cta, a, button, input, .xp-row, .nav, pre, .stat, .tabs, .verdict, .chip, .pill, .bubble-card, .lab-hero-card, .sm-col, .sm-bar, .of-grid > *, .of-bar, .lab-intro';
+    const BLOCK = '.rec-card, .rec-nav, .group-head, .tl, .edu-card, h1, .hero .lead, .strip p, .strip .row span, .stats, .sec-head h2, .sec-head p, .xp, footer > span, footer .links, .eyebrow, .tile, .orb-card, .project, .lab-panel, .cta, a, button, input, .xp-row, .nav, pre, .stat, .tabs, .verdict, .chip, .pill, .bubble-card, .lab-hero-card, .sm-col, .sm-bar, .of-grid > *, .of-bar, .lab-intro, .ai-art';
     let W = innerWidth, H = innerHeight, hot = null, mx = -1, my = -1;
 
     const bubbles = TOOLS.map(([icon, name, cat, desc], i) => {

@@ -817,3 +817,67 @@ h1 { width: fit-content; margin-left: auto; margin-right: auto; }
   .sm-body { grid-template-columns: 1fr 1fr; }
 }
 @media print { .lab-teasers, .lab-hero-card { display: none !important; } }
+
+/* ---------- AI tagline + robot octopus ---------- */
+.ai-band { padding-top: 40px; }
+.ai-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+.ai-art { margin: 0; }
+.ai-art svg { width: 100%; height: auto; display: block; overflow: visible; }
+.ai-copy h2 { font: 300 clamp(38px, 5vw, 64px)/1.04 var(--display); letter-spacing: -0.04em; margin-bottom: 20px; }
+.ai-copy h2 em { font-style: normal; background: linear-gradient(90deg, #a78bfa, #f472b6 45%, #2dd4bf); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ai-copy p { color: var(--ink-2); font-size: 17px; max-width: 460px; margin-bottom: 22px; }
+.ai-copy h2, .ai-copy p { background-color: var(--bg); box-shadow: 0 0 24px 14px var(--bg); border-radius: 18px; }
+.ai-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+#bot .shadow { fill: var(--ink); opacity: .08; }
+.ai-art { cursor: pointer; }
+#bot .shell { stroke: #44403c; stroke-width: 2; }
+#bot .dark-metal { fill: #44403c; stroke: #292524; stroke-width: 2; }
+#bot .seam { fill: none; stroke: #78716c; stroke-width: 1.5; opacity: .5; }
+#bot .glare { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; opacity: .7; }
+#bot .panel, #bot .visor { stroke: #57534e; stroke-width: 2; }
+#bot .logo-bar { fill: #5eead4; animation: beacon 2.4s ease-in-out infinite; }
+#bot .led { fill: #5eead4; } #bot .led.a { animation: beacon 1.2s infinite; } #bot .led.b { animation: beacon 1.2s .4s infinite; } #bot .led.c { animation: beacon 1.2s .8s infinite; }
+#bot .antenna { stroke: #57534e; stroke-width: 5; stroke-linecap: round; }
+#bot .beacon { fill: #f472b6; animation: beacon 1.6s ease-in-out infinite; }
+#bot .ear { fill: #5eead4; animation: beacon 2s ease-in-out infinite; }
+#bot .eye { fill: #ccfbf1; } #bot .eye-glow { fill: #2dd4bf; }
+#bot .eyes-open { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
+#bot .eye-arc { fill: none; stroke: #5eead4; stroke-width: 6; stroke-linecap: round; }
+#bot .eyes-happy { opacity: 0; transition: opacity .15s; }
+#bot.happy .eyes-happy { opacity: 1; } #bot.happy .eyes-open { opacity: 0; }
+#bot .mouth { fill: none; stroke: #5eead4; stroke-width: 3; stroke-linecap: round; opacity: .8; }
+#bot .limb-out { fill: none; stroke: #44403c; stroke-width: 22; stroke-linecap: round; stroke-linejoin: round; }
+#bot .limb { fill: none; stroke: #d6d3d1; stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; }
+#bot .joint { fill: url(#bgJoint); stroke: #44403c; stroke-width: 2; }
+#bot .finger { fill: none; stroke: #57534e; stroke-width: 6; stroke-linecap: round; }
+#bot .finger.thick { stroke: #a8a29e; stroke-width: 9; }
+#bot .arm-housing { fill: #44403c; stroke: #292524; stroke-width: 2; }
+#bot .arm-hub { fill: #292524; stroke: #a8a29e; stroke-width: 1.5; }
+#bot .arm-bolt { fill: #57534e; }
+#bot .arm-dark { fill: #292524; }
+#bot .arm-cyl { fill: #78716c; }
+#bot .arm-rod { fill: #f5f5f4; stroke: #a8a29e; stroke-width: .6; }
+#bot .arm-stripe { fill: #5eead4; opacity: .85; }
+#bot .arm-vent { fill: none; stroke: #57534e; stroke-width: 2; stroke-linecap: round; opacity: .7; }
+#bot .arm-hose { fill: none; stroke: #292524; stroke-width: 5; stroke-linecap: round; opacity: .85; }
+#bot .arm-led { fill: #f472b6; animation: beacon 1.4s ease-in-out infinite; }
+#bot .hand-seg { fill: url(#bgMetal); stroke: #44403c; stroke-width: 1.5; }
+#bot .hand-knuckle { fill: #44403c; stroke: #292524; stroke-width: 1; }
+#bot .hand-tip { fill: #d6d3d1; stroke: #44403c; stroke-width: 1.5; }
+#bot .palm-light { fill: #5eead4; opacity: .9; animation: beacon 1.8s ease-in-out infinite; }
+#bot .orbit { fill: none; stroke: #a78bfa; stroke-width: 1.4; stroke-dasharray: 3 5; opacity: .7; }
+#bot .orb { animation: orbPulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+#bot .orb-swirl { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; opacity: .55; }
+#bot .orb-txt { font: 600 13px var(--mono); letter-spacing: .2em; fill: #1e1b4b; text-anchor: middle; }
+#bot .tool-bg { fill: var(--card); stroke: #a78bfa; stroke-width: 1.5; }
+#bot .spark { fill: #fde68a; }
+#bot .say { opacity: 0; transition: opacity .2s; pointer-events: none; }
+#bot .say rect { fill: var(--ink); } #bot .say text { font: 500 13px var(--body); fill: var(--on-ink); text-anchor: middle; }
+#bot.happy .say { opacity: 1; }
+@keyframes beacon { 50% { opacity: .35; } }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes orbPulse { 50% { transform: scale(1.12); } }
+[data-theme="dark"] #bot .shadow { opacity: .4; fill: #000; }
+@media (max-width: 900px) { .ai-grid { grid-template-columns: 1fr; gap: 8px; } .ai-copy { text-align: center; } .ai-copy .sec-num { margin-left: auto; margin-right: auto; } .ai-copy p { margin-left: auto; margin-right: auto; } .ai-pills { justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { #bot .eyes-open, #bot .orb, #bot .beacon, #bot .ear, #bot .led, #bot .logo-bar, #bot .palm-light, #bot .arm-led { animation: none; } }
+@media print { .ai-band { display: none !important; } }
